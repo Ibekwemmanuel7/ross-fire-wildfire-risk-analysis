@@ -1,10 +1,14 @@
 DEM Data
 
-The USGS DEM used in this project is not stored in this repository due to GitHub file size limitations.
+The USGS DEM used for this project is not included in the repository because it exceeds GitHub file-size limits.
 
 
 
-Download the DEM from:
+Data Source:
+
+
+
+USGS National Map Downloader
 
 
 
@@ -12,7 +16,7 @@ https://apps.nationalmap.gov/downloader/
 
 
 
-Place the file in:
+Download the DEM and place it in:
 
 
 
@@ -20,7 +24,7 @@ data/dem/
 
 
 
-File used:
+Expected file:
 
 
 
