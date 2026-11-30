@@ -1,0 +1,4 @@
+scenario,temperature,humidity,wind
+Normal Summer Day,85,45,10
+Elevated Fire Weather,95,25,20
+Ross Fire Conditions,104,15,30

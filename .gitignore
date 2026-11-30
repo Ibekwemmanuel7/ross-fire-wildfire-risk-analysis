@@ -1,0 +1,11 @@
+# Large GIS files
+*.tif
+*.img
+*.aux.xml
+
+# Python
+.venv/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
